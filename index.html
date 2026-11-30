@@ -716,6 +716,7 @@ const pad=n=>String(n).padStart(2,'0');
 
 /* ---- content ---- */
 const work=[
+  {t:'Durra Essentials',img:'thumbs/durraessentials.webp',url:'https://durraessentials.com',u:'durraessentials.com',d:'Premium leather wallets, belts and bags — a deep green and gold brand with a best-seller collection and WhatsApp chat.',s:['Shopify','Leather goods']},
   {t:'Bayyinah',img:'thumbs/bayyinah.jpg',url:'https://www.bayyinah.in',u:'bayyinah.in',d:'Islamic bookstore with a headless React storefront on Cloudflare; Shopify runs products, orders and checkout.',s:['React','Storefront API','Cloudflare']},
   {t:'KheloGenius',img:'thumbs/khelogenius.jpg',url:'https://khelogenius.com',u:'khelogenius.com',d:'Kids\' store for early-learning busy books and toys — bright coral brand, WhatsApp chat, free shipping and easy returns.',s:['Shopify','D2C']},
   {t:'Sunnath Bazaar',img:'thumbs/sunnathbazaar.jpg',url:'https://sunnathbazaar.com',u:'sunnathbazaar.com',d:'Islamic essentials delivered across India, with cash on delivery and one-tap ordering on WhatsApp.',s:['Shopify','COD']},
@@ -1137,7 +1138,7 @@ const bodyGeo=new THREE.ExtrudeGeometry(rr(2.06,4.3,.34),{depth:.12,bevelEnabled
 const SW=1.88,SH=4.1;
 const scrGeo=(()=>{const g=new THREE.ShapeGeometry(rr(SW,SH,.26),12),p=g.attributes.position,uv=g.attributes.uv;for(let i=0;i<p.count;i++)uv.setXY(i,(p.getX(i)+SW/2)/SW,(p.getY(i)+SH/2)/SH);return g})();
 const bodyMat=new THREE.MeshStandardMaterial({color:0x0a0d16,roughness:.3,metalness:.7});
-const WORK=[['thumbs/bayyinah.jpg','Bayyinah','bayyinah.in'],['thumbs/khelogenius.jpg','KheloGenius','khelogenius.com'],['thumbs/sunnathbazaar.jpg','Sunnath Bazaar','sunnathbazaar.com'],['thumbs/alhindproperty.jpg','Al Hind Property','alhindproperty.com'],[null,'YumCakes','& client stores']];
+const WORK=[['thumbs/durraessentials.webp','Durra Essentials','durraessentials.com'],['thumbs/bayyinah.jpg','Bayyinah','bayyinah.in'],['thumbs/khelogenius.jpg','KheloGenius','khelogenius.com'],['thumbs/sunnathbazaar.jpg','Sunnath Bazaar','sunnathbazaar.com'],['thumbs/alhindproperty.jpg','Al Hind Property','alhindproperty.com'],[null,'YumCakes','& client stores']];
 const phones=[];
 const yum=()=>{const c=cvs(360,780),x=c.getContext('2d');x.fillStyle='#fff4ef';x.fillRect(0,0,360,780);x.fillStyle='#3b1c22';x.font='700 30px Poppins, sans-serif';x.fillText('YumCakes',26,64);
   const g=x.createLinearGradient(0,100,360,460);g.addColorStop(0,'#b84a5a');g.addColorStop(1,'#f3a3ad');x.fillStyle=g;x.beginPath();x.roundRect?x.roundRect(22,96,316,360,26):x.rect(22,96,316,360);x.fill();
